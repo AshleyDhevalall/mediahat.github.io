@@ -6,8 +6,8 @@
 (() => {
   "use strict";
 
-  const WHATSAPP_NUMBER = "27XXXXXXXXX"; // TODO: replace with your real WhatsApp Business number
-  const BUSINESS_NAME = "Brightside Social"; // Temporary working brand; replace after naming decision.
+  const WHATSAPP_NUMBER = "27826777211"; // TODO: replace with your real WhatsApp Business number
+  const BUSINESS_NAME = "Media Hat"; // Temporary working brand; replace after naming decision.
 
   const menuToggle = document.getElementById("menuToggle");
   const mainNav = document.getElementById("mainNav");
