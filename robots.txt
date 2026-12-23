@@ -1,0 +1,8 @@
+# Brightside Social website crawler instructions
+# This file is served from the website root: https://yourdomain.co.za/robots.txt
+
+User-agent: *
+Allow: /
+
+# Once your domain is final, add:
+# Sitemap: https://www.yourdomain.co.za/sitemap.xml
